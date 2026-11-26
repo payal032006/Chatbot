@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Local data & uploads
+database/*.db
+database/*.db-journal
+uploaded_files/*
+!uploaded_files/.gitkeep
+faiss_index/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
